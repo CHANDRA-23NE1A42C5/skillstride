@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📚 SkillStride - Student Hub</title>
+  <meta name="description" content="SkillStride - Your one-stop hub for courses, projects, internships, notes, and AI tools.">
+  <meta name="keywords" content="student hub, courses, internships, projects, AI tools, notes, skillstride">
+  <meta name="author" content="SkillStride">
+  <link rel="icon" href="favicon/book_icon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📚 SkillStride - Student Hub</h1>
+    <button id="darkToggle" aria-label="Toggle Dark Mode" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+    <nav>
+      <ul>
+        <li><a onclick="navigate('home')">Home</a></li>
+        <li><a onclick="navigate('notes')">Notes</a></li>
+        <li><a onclick="navigate('tools')">Tools</a></li>
+        <li><a onclick="navigate('contact')">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <button id="backBtn" onclick="goBack()" style="display:none;">⬅ Back</button>
+    <section id="home" class="active">
+      <h2>Welcome, Students!</h2>
+      <p>Your one-stop destination for courses, projects, internships, notes, and AI tools.</p>
+      <div class="link-buttons">
+        <button onclick="navigate('courses')">📖 Courses</button>
+        <button onclick="navigate('projects')">🛠️ Projects</button>
+        <button onclick="navigate('internships')">💼 Internships</button>
+      </div>
+    </section>
+    <section id="courses"><h3>Courses</h3><ul>
+      <li><a href="https://learn.microsoft.com/en-us/training/career-paths/data-analyst/" target="_blank">Data Analytics - Microsoft</a></li>
+      <li><a href="https://www.ibm.com/training/data-science" target="_blank">Data Science - IBM</a></li>
+      <li><a href="https://cloud.google.com/learn/gen-ai" target="_blank">Gen AI - Google</a></li>
+      <li><a href="https://www.linkedin.com/learning/topics/business-analysis" target="_blank">Business Analytics - LinkedIn</a></li>
+      <li><a href="https://www.simplilearn.com/web-development-certification-course" target="_blank">Web Development - Simplilearn</a></li>
+      <li><a href="https://www.accenture.com/us-en/services/interactive/ux-ui-design" target="_blank">UI/UX - Accenture</a></li>
+      <li><a href="https://www.ibm.com/security/education" target="_blank">Cybersecurity - IBM</a></li>
+      <li><a href="https://www.conted.ox.ac.uk/courses/project-management" target="_blank">Project Management - Oxford</a></li>
+      <li><a href="https://skillshop.exceedlms.com/student/path/18181-digital-marketing" target="_blank">Digital Marketing - Google</a></li>
+    </ul></section>
+    <section id="projects"><h3>Projects & Resources</h3><ul>
+      <li><a href="https://www.iiit.ac.in/" target="_blank">IIIT-Hyderabad Referral Program</a></li>
+      <li><a href="https://hackathon.withgoogle.com/" target="_blank">Google Hackathon</a></li>
+      <li><a href="https://careers.wipro.com/turboapply" target="_blank">Wipro Turbo APPLY Resources</a></li>
+      <li><a href="https://iitg.ac.in/" target="_blank">Credit-Linked Data Science Program - IIT Guwahati</a></li>
+      <li><a href="https://www.tcs.com/careers" target="_blank">TCS Ninja Roadmap & Application Guide</a></li>
+      <li><a href="https://forage.co/" target="_blank">AWS Solutions Architect Job Simulation - Forage</a></li>
+    </ul></section>
+    <section id="internships"><h3>Internships</h3><ul>
+      <li><a href="https://www.amazon.jobs/en/" target="_blank">Amazon AWS Internship</a></li>
+      <li><a href="https://careers.microsoft.com/students/us/en" target="_blank">Microsoft DevOps Internship</a></li>
+      <li><a href="https://www.infosys.com/careers" target="_blank">Infosys HackwithInfy</a></li>
+      <li><a href="https://www.skillindiadigital.gov.in/sector/list?forCourse=true" target="_blank">Skill India Digital Courses Internship</a></li>
+    </ul></section>
+    <section id="notes"><h3>Course Notes</h3><ul>
+      <li><a href="https://data-mozart.com/wp-content/uploads/2022/01/END-TO-END-ANALYTICS-WITH-MICROSOFT-POWER-BI.pdf" target="_blank">Microsoft Power BI Notes</a></li>
+      <li><a href="https://github.com/lijqhs/data-science-notes" target="_blank">IBM Data Science Notes (GitHub)</a></li>
+      <li><a href="https://www.scribd.com/document/768465515/generative-AI-Notes" target="_blank">Google Generative AI Notes</a></li>
+    </ul></section>
+    <section id="tools"><h3>AI Tools</h3><ul>
+      <li><a href="https://pictory.ai/" target="_blank">Pictory AI</a></li>
+      <li><a href="https://www.hedra.com/" target="_blank">Hedra AI</a></li>
+      <li><a href="https://chat.openai.com/" target="_blank">ChatGPT</a></li>
+      <li><a href="https://www.canva.com/" target="_blank">Canva AI Tools</a></li>
+    </ul></section>
+    <section id="contact"><h3>Contact Us</h3>
+      <form id="contactForm" action="https://formspree.io/f/xovlpylk" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required><br><br>
+        <input type="email" name="email" placeholder="Your Email" required><br><br>
+        <textarea name="message" placeholder="Your Message" required></textarea><br><br>
+        <button type="submit">Send</button>
+      </form>
+      <p style="font-size: small;">Your message will be sent directly to <b>chandrashekarvaasamsetti@gmail.com</b></p>
+      <p id="formStatus" class="success-message" style="display:none;">✅ Message sent successfully! We will get back to you soon.</p>
+    </section>
+  </main>
+  <footer><p>Made with ❤️ for Students</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
