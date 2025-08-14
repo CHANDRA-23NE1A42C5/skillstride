@@ -1,0 +1,17 @@
+:root { --bg-light: rgba(255, 255, 255, 0.85); --bg-dark: rgba(30, 30, 30, 0.85); --text-light: #333; --text-dark: #f0f0f0; --primary: #2e86de; --primary-dark: #1b4f72; }
+body { font-family: 'Segoe UI', sans-serif; margin: 0; background-size: cover; background-position: center; color: var(--text-light); transition: background 0.5s, color 0.3s; }
+body.dark-mode { background-color: #121212; color: var(--text-dark); }
+header { background-color: rgba(46, 134, 222, 0.9); color: white; padding: 20px; text-align: center; position: relative; }
+nav ul { list-style: none; padding: 0; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+nav a { color: white; text-decoration: none; font-weight: bold; cursor: pointer; }
+#darkToggle { position: absolute; top: 20px; right: 20px; background: white; color: var(--primary); border: none; padding: 8px 12px; border-radius: 5px; cursor: pointer; }
+main { padding: 20px; }
+section { display: none; background: var(--bg-light); padding: 15px; border-radius: 8px; margin-bottom: 20px; }
+body.dark-mode section { background: var(--bg-dark); }
+section.active { display: block; }
+button { background: var(--primary); color: white; border: none; padding: 10px 15px; border-radius: 5px; cursor: pointer; }
+button:hover { background: var(--primary-dark); }
+.link-buttons { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px; }
+footer { background: rgba(220, 221, 225, 0.9); text-align: center; padding: 10px; }
+@media (max-width: 600px) { nav ul { flex-direction: column; } .link-buttons { flex-direction: column; } }
+.success-message { color: green; margin-top: 10px; font-weight: bold; }
